@@ -1,0 +1,9 @@
+{"runId": "2744-239290",
+ "response":
+ {"inferSpecs":
+  {"suggestion":
+   "Inference produced no specs. Try `predictable specs infer` with adjusted code paths.",
+   "languages": ["py"],
+   "fileCount": 1,
+   "codePaths": ["."]}},
+ "inputsDigest": "868503809574268614:prove="}
