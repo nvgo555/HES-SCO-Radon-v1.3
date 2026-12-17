@@ -1,0 +1,8 @@
+{"withoutAreas": [],
+ "version": 1,
+ "undescribed":
+ [{"specId": "SPEC-001",
+   "name": "radon_core.py",
+   "key": "specs/radon_core.py.spec.md"}],
+ "newlyUndescribed": ["specs/radon_core.py.spec.md"],
+ "lastSyncUndescribed": ["specs/radon_core.py.spec.md"]}

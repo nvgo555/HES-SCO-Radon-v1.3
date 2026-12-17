@@ -1,1 +1,1 @@
-[{"calleePage":[],"callees":0,"callerPage":[],"callers":0,"danglingCalls":0,"fqn":"Code.radon_core.RadonMemoryCore.update_worldview","isEntryPoint":false,"isolated":true,"module":"","reachable":true}]
+[{"calleePage":[],"callees":0,"callerPage":[],"callers":0,"danglingCalls":0,"fqn":"Code.radon_core.RadonMemoryCore.update_worldview","isEntryPoint":false,"isolated":true,"module":"radon_core","reachable":true}]
